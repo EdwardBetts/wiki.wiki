@@ -126,12 +126,15 @@ The functions are—
   * show particular external link
   * show all local links
   * show all external links
+
 STEP ACROSS
   * local links
   * external links
+
 SHOW ALL
   * local transclusions
   * external transclusions
+
 STEP ACROSS
   * local transclusions
   * external transclusions
