@@ -6,7 +6,7 @@ Trademark note: The code is open source, but the name is not.  See appendix for 
 
 For over fifty years the Xanadu project has striven for a new and different world-- different then, and different now.  Many ideas of the current computer world were original with the Xanadu project, including the Web (see history section).  There remains one main idea that we still fight for, still unfulfilled-- VISIBLE CONNECTION BETWEEN PAGES.
 
-[show pix from 1972
+![](http://xanadu.com/ptf1.png)# 
 
 This is the main part of our design that the Web left out (and indeed prevents-- see section 2).
 
