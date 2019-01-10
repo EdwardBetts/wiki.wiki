@@ -1,12 +1,8 @@
-xuWhitepaper-D3
-
-PROJECT XANADU, THEN AND NOW
+# PROJECT XANADU, THEN AND NOW
 
 Theodor Holm Nelson, Founding Designer, Project Xanadu®
 
 Trademark note: The code is open source, but the name is not.  See appendix for options we suggest.
-
-
 
 For over fifty years the Xanadu project has striven for a new and different world-- different then, and different now.  Many ideas of the current computer world were original with the Xanadu project, including the Web (see history section).  There remains one main idea that we still fight for, still unfulfilled-- VISIBLE CONNECTION BETWEEN PAGES.
 
