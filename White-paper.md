@@ -6,7 +6,7 @@ Trademark note: The code is open source, but the name is not.  See appendix for 
 
 For over fifty years the Xanadu project has striven for a new and different world— different then, and different now.  Many ideas of the current computer world were original with the Xanadu project, including the Web (see history section).  There remains one main idea that we still fight for, still unfulfilled— VISIBLE CONNECTION BETWEEN PAGES.
 
-![](http://xanadu.com/ptf1.png)# 
+![](http://xanadu.com/ptf1.png)
 
 This is the main part of our design that the Web left out (and indeed prevents— see section 2).
 
@@ -14,7 +14,7 @@ This is a LITERARY concept, not intrinsically technical.
 
 Many writers see immediately that they need this, whereas technical people often do not.  (Our technicalities are far from what the rest of the technical world thinks about.)
 
-Our current Working Version: "Xanward".  (Rather than numbering our versions, a Xanadu redesign gets a new name.)
+Our current Working Version: "Xanward".  (Rather than numbering our versions, each Xanadu redesign gets a new name.)
 
 ### CONTENTS OF THIS WHITEPAPER
 
@@ -39,7 +39,7 @@ HERE'S HOW IT WORKED: content was kept clean of markup, for shared re-use.  All 
 
 DELIVERY: A document was not delivered as a lump file (like today's .txt, .doc files), but as a list of content characters and links to connect and format them.  
 
-COMMERCE: in order to facilitate a viable publishing system, publishers of content could require a very small payment per character (for which we coined the term "micropayment").  Content not paid for would not arrive.  We considered this fair and libertarian.
+COMMERCE: However, in order to facilitate a viable publishing system, publishers of content could require a very small payment per character (for which we coined the term "micropayment").  Content not paid for would not arrive.  We considered this fair and libertarian.
 
 PUBLICITY PROBLEMS: few bystanders recognized the unity and integrity of the design— people could not imagine jump-links (let alone visible connections), people objected to payment, etc.
 
@@ -57,7 +57,8 @@ In his original proposal for the World Wide Web (1989), Tim Berners-Lee wrote:
 
 However, the next year, instead of calling it "Ted Nelson's idea of a wide docuverse", he called it the World Wide Web.
 
-Our relations with Berners-Lee have been cordial, with meetings in Sausalito, Lexington, Tokyo and San Francisco.  
+Nevertheless, our relations with Berners-Lee have been cordial, with meetings in Sausalito, Lexington, Tokyo and San
+Francisco.
 
 However, the Web cannot do what we believe in.
 
@@ -86,13 +87,13 @@ Parallel pages will show bridges (beams or lines) to—
 
 ##### A SIMPLE LITERARY CONCEPT, DEEP ISSUES
 
-Gutenberg implemented a simple literary concept— movable type— but it required great technical experimentation, finding the right metal to melt into the molds, and the right ink to stink to that metal.
+Gutenberg implemented a simple literary concept— movable type— but it required great technical underpinnings, finding the right metal to melt into the molds, and the right ink to stick to that metal.
 
-Similarly, our simple literary concept
+Similarly, our simple literary concept 
 
 This is a literary document form— requiring both a data structure and system of presentation.
 
-##### ANYONE, ANYWHERE
+##### The Current Project ("Xanaward")
 
 The objective of the current project is to make it possible for anyone to publish and download parallel pages from anywhere on the Internet— without the downloading restrictions of the Web browser.
 
@@ -107,17 +108,17 @@ This content is then overlaid with xanalinks, which provide connection, formatti
 
 The xanalinks may in principle be stored anywhere on the net.
 
-### 5. The Viewer and Editor
+### The Viewer and Editor
 
 A xanapage can appear alone or in a flight of side-by-side pages.
 
 To see a xanapage, you will need a xanaviewer.
 
 The xanaviewer assembles xanadocs and presents them, allowing
- * link showing and following, within document or between documents
+ * link showing and following, within a document or between documents
  * following connections to sources (transclusions), either local (identities within current pages) or to original sources.
 
-##### Xanaviewer interface for connections
+##### Key list of functions
 
 The user can use keystrokes to travel between pages (mouse functions will come later).
 
@@ -174,7 +175,7 @@ We need to represent parallel pages and their connections.  First we will discus
 
 An author creates a xanapage in what seems to be an ordinary text editor, but it is not kept as a file, as in conventional word processors. The page is internally represented as a list of directions for making that page— a list of content and links to apply.
 
-These are combined in a list, combined in a list, called an EDL (Edit Decision List, a Holylwood term for assembling movies— but it's the same process).
+These are combined in a list, combined in a list, called an EDL (Edit Decision List, a Hollywood term for assembling movies— but it's the same process).
 
 The network address of the EDL is the address of the document.
 
@@ -236,11 +237,11 @@ A xanalink has—
  - a type definition
  - FACETS, which specify its parts.
   For example a "comment link" has a facet for
-  - what is commented on
-  - the content of the comment itself
+      - what is commented on
+      - the content of the comment itself
 
 In turn, a facet may point at more than one thing—
- for instance, a comment may point to several portions of different pages— and these we call "legs" of the facet, since they all have the same meaning.
+ for instance, a comment may point to several portions of different pages— and these we call "arms" of the facet, since they all have the same meaning.
 
 ##### 4.  DESIGN OVERLOAD OF THE XANALINK
 
@@ -275,7 +276,7 @@ In this regard it is used to maintain what programmers call "state".
 
 We are beginning with the xanaviewer, but of course our intention is much broader.
 
-We want to give you a system that will download xanadocs from anywhere (unlike the Web browser, with many restrictions).  We want you to be able to publish xanadocx anywhere on the net that you have permission.
+We want to give you a system that will download xanadocs from anywhere (unlike the Web browser, with many restrictions).  We want you to be able to publish xanadocs anywhere on the net that you have permission.
 
 This will require an installable application, which we call the Xanabase.
 
