@@ -4,7 +4,7 @@ Theodor Holm Nelson, Founding Designer, Project Xanadu®
 
 Trademark note: The code is open source, but the name is not.  See appendix for options we suggest.
 
-For over fifty years the Xanadu project has striven for a new and different world— different then, and different now.  Many ideas of the current computer world were original with the Xanadu project, including the Web (see history section).  There remains one main idea that we still fight for, still unfulfilled— VISIBLE CONNECTION BETWEEN PAGES.
+For over fifty years the Xanadu project has striven for a new and different world— different then, and different now.  Many ideas of the current computer world were original with the Xanadu project — hypertext, hypermedia, micropayment, the ISP (storing and serving content as a business), and of course the World Wide (see history section).  There remains one main idea that we still fight for, still unfulfilled— VISIBLE CONNECTION BETWEEN PAGES.
 
 ![](http://xanadu.com/ptf1.png)
 
@@ -39,7 +39,7 @@ HERE'S HOW IT WORKED: content was kept clean of markup, for shared re-use.  All 
 
 DELIVERY: A document was not delivered as a lump file (like today's .txt, .doc files), but as a list of content characters and links to connect and format them.  
 
-COMMERCE: However, in order to facilitate a viable publishing system, publishers of content could require a very small payment per character (for which we coined the term "micropayment").  Content not paid for would not arrive.  We considered this fair and libertarian.
+COMMERCE: Content could of course be given out free. However, in order to facilitate a viable publishing system, publishers of content could require a very small payment per character (for which we coined the term "micropayment").  Content not paid for would not arrive.  We considered this fair and libertarian.
 
 PUBLICITY PROBLEMS: few bystanders recognized the unity and integrity of the design— people could not imagine jump-links (let alone visible connections), people objected to payment, etc.
 
@@ -71,10 +71,12 @@ A xanadoc can be a single page, offering links, or a Flight— a group of pages 
 Visible connections are what distinguish Xanadu documents— xanapages and flights multiple xanapages— fom any other text system.  
 
 This is intended to be a new literary genre, simple but powerful, that generalizes sequential text, with—
+
  * sequential texts (vertical)
  * visible connections (horizontal)
 
 It will be a new form, for users who want to
+
  * read connected documents
  * connect documents
  * see sources
@@ -82,22 +84,23 @@ It will be a new form, for users who want to
  * comment
 
 Parallel pages will show bridges (beams or lines) to—
+
  * content that authors have linked
  * identical source content (transclusions)
 
 ##### A SIMPLE LITERARY CONCEPT, DEEP ISSUES
 
-Gutenberg implemented a simple literary concept— movable type— but it required great technical underpinnings, finding the right metal to melt into the molds, and the right ink to stick to that metal.
-
-Similarly, our simple literary concept 
-
 This is a literary document form— requiring both a data structure and system of presentation.
 
-##### The Current Project ("Xanaward")
+Gutenberg implemented a simple literary concept— movable type— but it required great technical underpinnings—finding the right metal to melt into the molds, and the right ink to stick to that metal.
+
+While simple, it requires technicalities.
+
+##### THE CURRENT PROJECT ("XANWARD")
 
 The objective of the current project is to make it possible for anyone to publish and download parallel pages from anywhere on the Internet— without the downloading restrictions of the Web browser.
 
-##### THE STRUCTURE OF DATA 
+##### The Structure of Data 
 
 Just as in Xanadu Classic, a xanadoc is assembled from raw content.  The raw content has no embedments or metadata.
 
@@ -110,39 +113,46 @@ The xanalinks may in principle be stored anywhere on the net.
 
 ### The Viewer and Editor
 
+A xanapage contains sequential text of any length.
+
 A xanapage can appear alone or in a flight of side-by-side pages.
 
 To see a xanapage, you will need a xanaviewer.
 
-The xanaviewer assembles xanadocs and presents them, allowing
+The xanaviewer assembles xanadocs and presents them, allowing — 
+
  * link showing and following, within a document or between documents
  * following connections to sources (transclusions), either local (identities within current pages) or to original sources.
 
-##### Key list of functions
+##### Keystroke functions
 
 The user can use keystrokes to travel between pages (mouse functions will come later).
 
 The functions are—
+
   * show particular local link
   * show particular external link
   * show all local links
   * show all external links
 
 STEP ACROSS
+
   * local links
   * external links
 
 SHOW ALL
+
   * local transclusions
   * external transclusions
 
 STEP ACROSS
+
   * local transclusions
   * external transclusions
 
 ##### TEXT EDITOR
 
-The user will be able to edit or add pages.
+The authoring user will be able to edit, add or remove pages.
 
 ##### LINK EDITOR
 
@@ -152,22 +162,11 @@ There will be a stored definition of available link types and their facets, for 
 
 Also a "done" button.
 
-##### Other possible interfaces
+##### OTHER POSSIBLE INTERFACES
 
 In principle we might provide an API allowing users to create other interfaces to these xanaviewer functions.
 
 ###  STRUCTURES UNDERNEATH
-
-TOPICS BELOW:
- 0.  Representing parallel pages
- 1.  the Edit Decision List
- 2.  the spanpointer
- 3.  the xanalink in general
- 4.  a few link types
- 5.  the flight link, in particular
-
-
-##### 0.  Representing parallel pages
 
 We need to represent parallel pages and their connections.  First we will discuss the pages, then the connections.
 
@@ -209,7 +208,7 @@ span: http://hyperland.com/xuCambDemo/J.Ineffable.txt,start=299,length=343
 
 This tells the system to bring in a span of characters from that textfile, beginning with the 299th character.  (A total of 343 characters.)
 
-##### 3. THE XANALINK
+##### 3. The Xanalink In General
 
 The xanalink is a table.
 
@@ -218,6 +217,7 @@ Since we do not embed anything in the data, the xanalink must represent not just
 Xanadu document design is based on the xanalink and its varieties.
 
 A xanalink may specify a
+
  - relation
  - property
  - connection
@@ -225,13 +225,15 @@ A xanalink may specify a
  - format
 
 There will be many types of xanalink; initially we will demonstrate only a few, especially
+
  - "typeless" link
  - comment link
  - flight link, which brings in multiple pages
 
-##### 4.  XANALINK AS A TABLE
+##### 4.  Xanalink as a Table
 
 A xanalink has—
+
  - a network address
  - an ID
  - a type definition
@@ -243,15 +245,16 @@ A xanalink has—
 In turn, a facet may point at more than one thing—
  for instance, a comment may point to several portions of different pages— and these we call "arms" of the facet, since they all have the same meaning.
 
-##### 4.  DESIGN OVERLOAD OF THE XANALINK
+##### 5.  DESIGN OVERLOAD OF THE XANALINK
 
 Because we embed nothing in the data, Xanalinks must represent 
+
  - connections
  - metadata
  - markup
  - current states
 
-##### 5. EXAMPLE: THE FLIGHT LINK
+##### Example: The Flight Link
 
 A flight is maintained as a list of xanapages.
 
@@ -266,13 +269,13 @@ Simplified example:
  facet otherpage = pageID
  …
 ```
-##### 6. EXAMPLE: THE LAYOUT LINK
+##### Example: The Layout Link
 
 A layout link specifies how to arrange the pages of a flight.  It specifies a flight link, and gives parameters for each page.
 
 In this regard it is used to maintain what programmers call "state".
 
-### 7.  THE  XANABASE (in open source)
+### 6.  THE  XANABASE (in open source)
 
 We are beginning with the xanaviewer, but of course our intention is much broader.
 
@@ -283,11 +286,12 @@ This will require an installable application, which we call the Xanabase.
 The Xanabase will be written in Python, but will require separate compilations for Mac, Windows and Linux.
 
 Its parts are
+
  - THE XANAVIEWER (eventually to include an editor)
  - THE FETCHER (to bring parts from anywhere)
  - THE PUBLISHING MODULE— (to place content, EDLs and xanalinks anywhere— can't call it Publisher,  since that's a person).
 
-### 8.  FURTHER DETAILS, FOR PARTICIPANTS
+### 7.  FURTHER DETAILS, FOR PARTICIPANTS
 
 What we are attempting is a small part of a much larger vision.
 
@@ -300,7 +304,7 @@ An editor, of course, with extendable functionality.
 This is one of the reasons for putting this in open source.
 
 We are concentrating on text because it is the hardest,
- and least understood.
+ and least understood, by the world.
 
 In principle any type of raw content may be included
  in a xanadoc EDL.
@@ -308,6 +312,7 @@ In principle any type of raw content may be included
 However, we are beginning with text,
  since  it is the most fundamental and controversial,
 although in principle we can have
+
  - pictures and subpictures [there is a transclusible subpicture W3C standard]
  - audio
  - video
@@ -321,14 +326,15 @@ A web page can point to a xanadoc, and a xanadoc can point to a Web page, but of
 
 ### n.  TRADEMARK NOTICES
 
-Note that "Xanadu" is the personal (and paid-for) registered trademark of Ted Nelson, as is the Flaming-X symbol.  Please leave those trademarks to the originators.
+Note that "Xanadu" is the personal (and paid-for) registered trademark of Ted Nelson, as is the Flaming-X symbol.  Please leave those trademarks to the originators and his successors.
 
 Anyone else using these software designs is asked not to use these trademarks.  Other terms beginning with "xana-" are not trademarked and may be used freely by others, though we hope with our same meaning.
 
 The following are NOT trademarked:
+
  * xanalink
  * xanapage
  * xanaflight
  * xanadoc
 
-Many other terms (xanalogical, xantic ...) are freely available.  "Nelson document" has been proposed by Jason Scott for parallel pages with visible connections.
+Many other terms (xanalogical, xantic ...) are freely available.  "Nelson document" has been proposed by Jason Scott for parallel pages with visible connections. This is not a trademark.
